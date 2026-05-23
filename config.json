@@ -1,0 +1,140 @@
+{
+  "portfolio": {
+    "personal": {
+      "name": "Your Name",
+      "title": "Data Analyst | Problem Solver | Insights Finder",
+      "subtitle": "I help businesses find valuable insights through data",
+      "email": "your.email@example.com",
+      "phone": "+1 (234) 567-8900",
+      "profileImage": "https://via.placeholder.com/300",
+      "aboutImage": "https://via.placeholder.com/400"
+    },
+    "social": {
+      "linkedin": "https://linkedin.com/in/yourprofile",
+      "github": "https://github.com/yourprofile",
+      "twitter": "https://twitter.com/yourprofile",
+      "email": "mailto:your.email@example.com",
+      "whatsapp": "https://wa.me/1234567890"
+    },
+    "about": {
+      "headline": "Hello, I'm Your Name!",
+      "bio": "I'm a passionate data analyst with a proven track record in various analytical roles. I specialize in turning raw data into actionable insights that drive business decisions.",
+      "bio2": "With expertise in SQL, Python, data visualization, and statistical analysis, I've helped organizations optimize their processes and increase revenue through data-driven strategies.",
+      "bio3": "When I'm not analyzing data, you can find me exploring new technologies, reading about industry trends, or contributing to open-source projects.",
+      "cvUrl": "https://drive.google.com/file/d/YOUR_CV_ID/view"
+    },
+    "skills": {
+      "programming": ["Python", "SQL", "JavaScript", "R"],
+      "visualization": ["Tableau", "Power BI", "Looker Studio", "Matplotlib/Seaborn"],
+      "tools": ["Excel/Google Sheets", "Google BigQuery", "Git & GitHub", "Jupyter Notebook"],
+      "methods": ["EDA", "A/B Testing", "Statistical Analysis", "Linear Regression", "Logistic Regression", "RFM Segmentation", "Cohort Analysis", "Data Cleaning"]
+    },
+    "experience": [
+      {
+        "title": "Senior Data Analyst",
+        "company": "Your Company Name",
+        "period": "2023 - Present",
+        "description": "Led data analytics initiatives resulting in 25% operational efficiency improvement"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Previous Company",
+        "period": "2021 - 2023",
+        "description": "Developed dashboards and reports for key stakeholders reducing reporting time by 40%"
+      },
+      {
+        "title": "Junior Data Analyst",
+        "company": "First Company",
+        "period": "2020 - 2021",
+        "description": "Assisted in data cleaning and preparation for analysis projects"
+      }
+    ],
+    "education": [
+      {
+        "title": "Advanced Certification in Data Analytics",
+        "institution": "DataCamp / Coursera",
+        "year": "2023",
+        "description": "Completed 100+ hours of intensive training in data analytics"
+      },
+      {
+        "title": "Master's Degree in Data Science",
+        "institution": "University Name",
+        "period": "2021 - 2023",
+        "gpa": "3.8/4.0",
+        "description": "Focus on Statistical Analysis and Machine Learning"
+      },
+      {
+        "title": "Bachelor's Degree in Statistics",
+        "institution": "University Name",
+        "period": "2017 - 2021",
+        "gpa": "3.7/4.0",
+        "description": "Relevant coursework in data analysis and probability"
+      }
+    ],
+    "projects": [
+      {
+        "id": 1,
+        "title": "Uber Pricing Optimization",
+        "subtitle": "Data Analysis | Linear Regression | Tableau",
+        "description": "An end-to-end analysis of pricing models for Uber bookings in NYC. Used linear regression to identify key variables affecting revenue and recommended a pricing strategy that increased revenue by 11.5%.",
+        "image": "https://via.placeholder.com/500x300",
+        "tools": ["Python", "Tableau", "Linear Regression"],
+        "links": {
+          "deck": "#",
+          "dashboard": "#",
+          "code": "#"
+        }
+      },
+      {
+        "id": 2,
+        "title": "IBM Employee Attrition Prediction",
+        "subtitle": "Predictive Analytics | Logistic Regression | Tableau",
+        "description": "Focused on decreasing employee attrition using logistic regression to predict attrition patterns. Developed strategies expected to decrease attrition by 3.41% with improved employee conditions.",
+        "image": "https://via.placeholder.com/500x300",
+        "tools": ["Python", "Tableau", "Logistic Regression"],
+        "links": {
+          "deck": "#",
+          "dashboard": "#",
+          "code": "#"
+        }
+      },
+      {
+        "id": 3,
+        "title": "Fast Food Marketing A/B Testing",
+        "subtitle": "Statistical Analysis | ANOVA | A/B Testing",
+        "description": "Determined the most profitable marketing campaign using A/B testing and ANOVA statistical analysis. Identified significant differences between campaigns across various market segments.",
+        "image": "https://via.placeholder.com/500x300",
+        "tools": ["Statistics", "ANOVA", "Python"],
+        "links": {
+          "deck": "#",
+          "analysis": "#",
+          "code": "#"
+        }
+      },
+      {
+        "id": 4,
+        "title": "E-Commerce Cohort Analysis & RFM",
+        "subtitle": "Segmentation | Cohort Analysis | SQL",
+        "description": "Boosted retention rate through RFM segmentation and cohort analysis. Developed treatment strategies for each customer segment expected to increase retention rate by 5.8% - 23.4%.",
+        "image": "https://via.placeholder.com/500x300",
+        "tools": ["SQL", "Python", "Google Sheets"],
+        "links": {
+          "cohort": "#",
+          "sales": "#",
+          "analysis": "#"
+        }
+      }
+    ],
+    "theme": {
+      "primaryColor": "#0d6efd",
+      "secondaryColor": "#6c757d",
+      "successColor": "#198754",
+      "dangerColor": "#dc3545",
+      "warningColor": "#ffc107",
+      "infoColor": "#0dcaf0",
+      "lightColor": "#f8f9fa",
+      "darkColor": "#212529",
+      "whiteColor": "#ffffff"
+    }
+  }
+}
